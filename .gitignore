@@ -1,0 +1,12 @@
+# Dataset files
+Dataset/*.csv
+
+# macOS
+.DS_Store
+
+# Environment files and credentials
+.env
+
+# Database files
+*.db
+*.sqlite
